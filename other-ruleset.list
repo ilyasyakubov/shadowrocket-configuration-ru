@@ -1,7 +1,7 @@
 # NAME: Other ruleset
 # AUTHOR: Ilyas Yakubov
 # REPO: https://github.com/ilyasyakubov/shadowrocket-configuration-ru
-# UPDATE: 2026-10-07 11:09:00
+# UPDATE: 2026-12-05 09:22:00
 
 # Other rules
 DOMAIN-SUFFIX,4pda.ru
@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,ishosting.com
 DOMAIN-SUFFIX,ishosting.io
 DOMAIN-SUFFIX,kayenworks.com
 DOMAIN-SUFFIX,kmail-lists.com
+DOMAIN-SUFFIX,lego.com
 DOMAIN-SUFFIX,mcpeaddons.com
 DOMAIN-SUFFIX,meduza.io
 DOMAIN-SUFFIX,mi.com
