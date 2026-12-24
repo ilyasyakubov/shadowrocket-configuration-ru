@@ -1,9 +1,0 @@
-# NAME: Grok ruleset
-# AUTHOR: Ilyas Yakubov
-# REPO: https://github.com/ilyasyakubov/shadowrocket-configuration-ru
-# UPDATE: 2026-06-28 17:16:00
-
-# Grok
-DOMAIN-KEYWORD,grok
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,x.ai
